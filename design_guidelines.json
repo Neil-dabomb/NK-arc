@@ -1,0 +1,154 @@
+{
+  "project_title": "Neil Kent — Futuristic Cyber-Physical Portfolio",
+  "archetype": "ARCHETYPE 2 & 7: THE PERFORMANCE PRO & ELECTRIC NEON (Futuristic Cyber-Physical Engineering)",
+  "vibe": "Awwwards Site-of-the-Day, ultra-clean deep black interface with vivid electric red energy arcs, interactive code-rendered circuit core, micro-segmented technical typography, and fluid circuit-tracing borders.",
+  "author_info": {
+    "name": "Neil Kent",
+    "title": "Computer Engineering Student @ UT Dallas",
+    "domains": "Computer Engineering · Software · Cloud · WebXR · Digital Systems",
+    "university": "University of Texas at Dallas (UT Dallas)",
+    "instagram": "https://www.instagram.com/neil.dabomb/",
+    "instagram_handle": "@neil.dabomb"
+  },
+  "colors": {
+    "pure_black": "#000000",
+    "background_base": "#030305",
+    "card_dark": "#08080C",
+    "card_border_idle": "#1F1F28",
+    "electric_red": "#FF233D",
+    "electric_red_glow": "rgba(255, 35, 61, 0.45)",
+    "bright_white": "#F5F5F7",
+    "muted_gray": "#A1A1AA",
+    "deep_slate": "#14141B",
+    "active_highlight": "#FF3B53"
+  },
+  "typography": {
+    "heading_font": "Orbitron, system-ui, -apple-system, sans-serif",
+    "body_font": "Inter, system-ui, -apple-system, sans-serif",
+    "mono_font": "Kode Mono, 'JetBrains Mono', Consolas, monospace",
+    "rules": {
+      "h1_hero": "text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight uppercase",
+      "h2_section": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight uppercase",
+      "h3_sub": "text-xl sm:text-2xl font-semibold tracking-wide",
+      "technical_labels": "text-xs sm:text-sm font-mono tracking-[0.2em] uppercase text-[#FF233D]",
+      "body": "text-sm sm:text-base leading-relaxed text-[#A1A1AA]"
+    }
+  },
+  "google_fonts_embed": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Kode+Mono:wght@400;500;600;700&family=Orbitron:wght@500;700;800;900&display=swap",
+  "key_components": [
+    {
+      "name": "IntroArcSequence",
+      "description": "Full-screen initial boot sequence. Displays the futuristic 'NK' monogram at screen center. Thin red electrical arcs emerge dynamically from both left and right edges on canvas/SVG. When converging at center, a shockwave pulse triggers, unlocking the kinetic portfolio with audio-visual impact and offering 'Skip Intro' and 'Replay Intro' toggles."
+    },
+    {
+      "name": "FixedNavDock",
+      "description": "Glassmorphic floating pill dock (backdrop-blur-xl bg-black/80 border border-[#1F1F28] rounded-full px-6 py-3) with animated NK monogram, quick-anchor navigation links (#projects, #about, #resume, #gallery, #contact), circular SVG scroll progress ring with red trace, and 'Replay Intro' trigger."
+    },
+    {
+      "name": "KineticHero",
+      "description": "Desktop split / Mobile stacked hero. Left: Overline badge 'SYSTEM STATUS // ONLINE' with pulsing red diode, Orbitron H1 masked stagger-reveal 'NEIL KENT', subtitle 'Computer Engineering · Software · Cloud · WebXR', CTA buttons 'View Projects' (electric red glow) and 'Download Résumé' (glass outline), plus live telemetric coordinates. Right: Interactive 3D Circuit Core rendered via HTML5 Canvas and CSS 3D transforms that tracks mouse movement, pulsing glowing data buses and rotating silicon die layers."
+    },
+    {
+      "name": "EditorialMarquee",
+      "description": "Slow, high-end editorial ribbon separating sections using Kode Mono font with low-contrast muted zinc and glowing red delimiters: 'UT DALLAS // VERILOG // AWS ARCHITECTURE // WEBXR / THREE.JS // EMBEDDED C // FPGA // FULL-STACK REACT'."
+    },
+    {
+      "name": "BentoProjectGrid",
+      "description": "Tetris-style asymmetrical bento layout for Neil Kent's flagship projects. Card 1 (Dominant Hero, 8 cols): HydroTwin — Cyber-Physical Digital Twin for Water Treatment. Features live interactive 3D water simulation toggle, circuit-tracing border animation, tech stack pills, and GitHub/Demo links. Card 2 (4 cols): AWS University Course Chatbot (Bedrock, Lambda, DynamoDB). Card 3 (4 cols): Student Marketplace (Distributed Cloud & Auth). Card 4 (8 cols): 16-Bit ALU & Digital Logic System (Verilog, FPGA, Gate-level synthesis). Cards feature self-drawing red circuit SVG borders on intersection."
+    },
+    {
+      "name": "AboutCircuitSection",
+      "description": "Portrait of Neil Kent alongside his engineering narrative at UT Dallas. Animated interactive circuit trace canvas in background connecting hardware (silicon), cloud (AWS), and spatial computing (WebXR) node points."
+    },
+    {
+      "name": "ResumeScanlineSection",
+      "description": "Technical dossier layout for Education (UT Dallas B.S. Computer Engineering), Work/Research Experience, and Categorized Competencies. Features interactive laser scan-line reveal effect on entry and working Download Résumé trigger with simulated printable PDF/print sheet."
+    },
+    {
+      "name": "PhotoGalleryLightbox",
+      "description": "Curated gallery showcasing HydroTwin digital twin renders, laboratory sessions, hardware breadboards, and hackathon prototypes. Staggered reveal cards with red crosshair HUD corners, expanding into a full keyboard-accessible modal lightbox (Escape to close, Next/Prev navigation)."
+    },
+    {
+      "name": "TerminalContactPanel",
+      "description": "Cyberpunk CLI terminal interface. Emulates an authenticated session: 'neil@utdallas:~$ ./send_transmission.sh'. Direct interactive links to Instagram (@neil.dabomb), LinkedIn, GitHub, and Copy-to-Clipboard email functionality with red laser pulse wave."
+    }
+  ],
+  "image_urls": {
+    "portrait": {
+      "url": "https://images.unsplash.com/photo-1790269117072-2f836ba15b45?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHw0fHxzb2Z0d2FyZSUyMGVuZ2luZWVyJTIwcG9ydHJhaXQlMjB0ZWNofGVufDB8fHx8MTc5Njg1MjEwNnww&ixlib=rb-4.1.0&q=85",
+      "alt": "Neil Kent - Computer Engineering Student at UT Dallas",
+      "category": "About Portrait & Dossier Header"
+    },
+    "hydrotwin_visual": {
+      "url": "https://images.unsplash.com/photo-1662301495696-9150da6f125b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHw0fHx3YXRlciUyMHNpbXVsYXRpb24lMjAzZCUyMGRpZ2l0YWwlMjB0d2lufGVufDB8fHx8MTc5Njg1MjExMnww&ixlib=rb-4.1.0&q=85",
+      "alt": "HydroTwin Digital Twin Fluid & Sensor Simulation",
+      "category": "HydroTwin Flagship Project Showcase"
+    },
+    "circuit_core_texture": {
+      "url": "https://images.unsplash.com/photo-1792328458349-f7dc2d114c82?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwxfHx2ciUyMGhlYWRzZXQlMjBjeWJlciUyMGRpZ2l0YWwlMjB0ZWNobm9sb2d5fGVufDB8fHx8MTc5Njg1MjEwNnww&ixlib=rb-4.1.0&q=85",
+      "alt": "Digital Logic and Cyber-Physical Hardware Structure",
+      "category": "ALU & Digital Systems Project Feature"
+    },
+    "webxr_experience": {
+      "url": "https://images.unsplash.com/photo-1782330389364-889dca412416?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHw0fHx2ciUyMGhlYWRzZXQlMjBjeWJlciUyMGRpZ2l0YWwlMjB0ZWNobm9sb2d5fGVufDB8fHx8MTc5Njg1MjEwNnww&ixlib=rb-4.1.0&q=85",
+      "alt": "WebXR and Spatial Holographic Interface",
+      "category": "WebXR & Spatial Projects Gallery"
+    },
+    "cloud_infrastructure": {
+      "url": "https://images.unsplash.com/photo-1782330300668-f85cb4d0fe6e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwzfHx2ciUyMGhlYWRzZXQlMjBjeWJlciUyMGRpZ2l0YWwlMjB0ZWNobm9sb2d5fGVufDB8fHx8MTc5Njg1MjEwNnww&ixlib=rb-4.1.0&q=85",
+      "alt": "AWS Cloud Distributed Nodes and DynamoDB Pipeline",
+      "category": "AWS Course Chatbot Project Showcase"
+    },
+    "digital_fluid_sculpture": {
+      "url": "https://images.unsplash.com/photo-1752756309759-327552185e6b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHwxfHx3YXRlciUyMHNpbXVsYXRpb24lMjAzZCUyMGRpZ2l0YWwlMjB0d2lufGVufDB8fHx8MTc5Njg1MjExMnww&ixlib=rb-4.1.0&q=85",
+      "alt": "HydroTwin Real-Time Flow Dynamics",
+      "category": "Gallery Item 2"
+    }
+  },
+  "interactive_rules": {
+    "data_testids": {
+      "intro_skip_btn": "intro-skip-btn",
+      "intro_replay_btn": "intro-replay-btn",
+      "nav_dock": "nav-dock",
+      "nav_projects_link": "nav-projects-link",
+      "nav_about_link": "nav-about-link",
+      "nav_resume_link": "nav-resume-link",
+      "nav_gallery_link": "nav-gallery-link",
+      "nav_contact_link": "nav-contact-link",
+      "hero_view_projects_btn": "hero-view-projects-btn",
+      "hero_download_resume_btn": "hero-download-resume-btn",
+      "hero_circuit_core": "hero-circuit-core",
+      "project_card_hydrotwin": "project-card-hydrotwin",
+      "project_card_chatbot": "project-card-chatbot",
+      "project_card_marketplace": "project-card-marketplace",
+      "project_card_alu": "project-card-alu",
+      "resume_download_btn": "resume-download-btn",
+      "gallery_lightbox_modal": "gallery-lightbox-modal",
+      "gallery_lightbox_close": "gallery-lightbox-close",
+      "terminal_contact_form": "terminal-contact-form",
+      "social_instagram_link": "social-instagram-link",
+      "social_linkedin_link": "social-linkedin-link",
+      "social_github_link": "social-github-link",
+      "social_email_copy_btn": "social-email-copy-btn"
+    },
+    "motion_strategy": {
+      "initial_load": "Converging red laser arcs on HTML5 Canvas / SVG paths followed by central screen bloom and logo reveal. Provide immediate bypass with Skip Intro.",
+      "scroll_feel": "Smooth weighted scrolling with native requestAnimationFrame or lightweight momentum interpolation.",
+      "circuit_borders": "SVG stroke-dasharray and stroke-dashoffset transition that illuminates 1px border lines when cards enter the viewport.",
+      "interactive_core": "Mouse-position reactive 3D matrix transform with pulsing SVG circuit nodes, concentric radar traces, and core diode glow.",
+      "reduced_motion": "Wrap animations with media query window.matchMedia('(prefers-reduced-motion: reduce)') to disable continuous orbital motion and fast strobe."
+    }
+  },
+  "implementation_files": [
+    "/app/frontend/src/App.js",
+    "/app/frontend/src/index.css",
+    "/app/frontend/tailwind.config.js"
+  ],
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": {
+    "design_tone": "Pure black (#000000) canvas with surgical 1px borders, electric red accents (#FF233D), and high typographic contrast. No washed-out default SaaS aesthetics.",
+    "no_emoji_rule": "Strictly forbidden to use AI assistant emojis (🤖, 🧠, 💡, 🔮, 🎯). Use Lucide icons (Cpu, Zap, Terminal, Box, Globe, Shield, Activity, Layers, Download, ExternalLink, Instagram, Linkedin, Github, Mail).",
+    "transparency_rule": "Never leave overlays or dropdowns with transparent backgrounds. Always provide glassmorphism with solid dark underlay (e.g. bg-black/85 backdrop-blur-xl border border-zinc-800).",
+    "spacing_philosophy": "Use generous padding (p-6, p-8, py-24, py-32) so content feels cinematic rather than cramped.",
+    "accessibility": "Contrast ratios exceed APCA requirements. All interactive buttons have explicit hover colors and data-testid attributes."
+  }
+}

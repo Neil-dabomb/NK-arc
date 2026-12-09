@@ -1,56 +1,53 @@
-import { useEffect } from "react";
-import "@/App.css";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import axios from "axios";
-import { HOME } from "@/constants/testIds";
+import { useCallback, useEffect, useState } from "react";
+import { AnimatePresence, MotionConfig } from "framer-motion";
+import { Intro } from "./components/Intro";
+import { NavDock } from "./components/NavDock";
+import { Hero } from "./components/Hero";
+import { Marquee } from "./components/Marquee";
+import { Projects } from "./components/Projects";
+import { About } from "./components/About";
+import { Resume } from "./components/Resume";
+import { Gallery } from "./components/Gallery";
+import { Contact } from "./components/Contact";
+import { initLenis, jumpToTop, setScrollLocked } from "./lib/scroll";
 
-const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
-const API = `${BACKEND_URL}/api`;
+const reducedAtStart = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-const Home = () => {
-  const helloWorldApi = async () => {
-    try {
-      const response = await axios.get(`${API}/`);
-      console.log(response.data.message);
-    } catch (e) {
-      console.error(e, `errored out requesting / api`);
-    }
-  };
+function App() {
+  const [introKey, setIntroKey] = useState(0);
+  const [introOn, setIntroOn] = useState(() => !reducedAtStart());
 
   useEffect(() => {
-    helloWorldApi();
+    const destroy = initLenis();
+    return destroy;
+  }, []);
+
+  useEffect(() => {
+    setScrollLocked(introOn);
+  }, [introOn]);
+
+  const endIntro = useCallback(() => setIntroOn(false), []);
+  const replay = useCallback(() => {
+    jumpToTop();
+    setIntroKey((k) => k + 1);
+    setIntroOn(true);
   }, []);
 
   return (
-    // The marker attribute below lets the platform probe detect the stock splash — remove it with this page
-    <div data-emergent-splash>
-      <header className="App-header">
-        <a
-          data-testid={HOME.emergentLink}
-          className="App-link"
-          href="https://emergent.sh"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img src="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4" />
-        </a>
-        <p className="mt-5">Building something incredible ~!</p>
-      </header>
-    </div>
-  );
-};
-
-function App() {
-  return (
-    <div className="App">
-      <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Home />}>
-            <Route index element={<Home />} />
-          </Route>
-        </Routes>
-      </BrowserRouter>
-    </div>
+    <MotionConfig reducedMotion="user">
+      <a href="#projects" className="skip-link" data-testid="skip-to-content">Skip to content</a>
+      <AnimatePresence>{introOn && <Intro key={introKey} onDone={endIntro} />}</AnimatePresence>
+      <NavDock onReplay={replay} />
+      <main className="bg-black text-[#F5F5F7] noise">
+        <Hero key={introKey} ready={!introOn} />
+        <Marquee />
+        <Projects />
+        <About />
+        <Resume />
+        <Gallery />
+        <Contact />
+      </main>
+    </MotionConfig>
   );
 }
 
