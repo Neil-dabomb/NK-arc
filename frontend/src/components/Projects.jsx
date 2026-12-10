@@ -53,6 +53,7 @@ const ProjectCard = ({ p, i }) => (
         </h3>
         <p className="mt-2 font-mono text-[11px] tracking-[0.2em] uppercase text-[#A1A1AA]">What I built</p>
         <p className={`mt-2 text-sm sm:text-base leading-relaxed text-[#A1A1AA] ${p.layout === "hero" ? "max-w-xl" : ""}`}>{p.built}</p>
+        {p.stack.length > 0 && (
         <ul className="mt-5 flex flex-wrap gap-2" aria-label="Tools used">
           {p.stack.map((s) => (
             <li key={s} className="font-mono text-[11px] tracking-[0.12em] uppercase border border-[#1F1F28] px-2.5 py-1 text-[#F5F5F7] group-hover:border-[#FF233D]/40 transition-colors duration-300">
@@ -60,6 +61,7 @@ const ProjectCard = ({ p, i }) => (
             </li>
           ))}
         </ul>
+        )}
         <Links p={p} />
       </div>
     </article>
@@ -69,7 +71,7 @@ const ProjectCard = ({ p, i }) => (
 export const Projects = () => (
   <section id="projects" className="relative bg-black px-5 sm:px-10 lg:px-16 py-24 sm:py-32" aria-labelledby="projects-title">
     <div className="mx-auto max-w-[1440px]">
-      <SectionHead index="01" kicker="Featured projects" title="Selected Work">
+      <SectionHead index="01" kicker="Work" title="Featured Projects">
         Each card is wired with a live trace. Placeholder visuals stay in until the real screenshots and clips arrive.
       </SectionHead>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-5 lg:gap-6">
