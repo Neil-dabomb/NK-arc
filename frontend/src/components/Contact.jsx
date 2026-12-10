@@ -5,7 +5,7 @@ import { scrollToId } from "../lib/scroll";
 
 const CHANNELS = [
   { id: "instagram", label: "instagram", value: PROFILE.instagramHandle, href: PROFILE.instagram, Icon: Instagram },
-  { id: "linkedin", label: "linkedin", value: PROFILE.linkedin ? "/in/neil-kent" : "[profile URL pending]", href: PROFILE.linkedin, Icon: Linkedin },
+  { id: "linkedin", label: "linkedin", value: PROFILE.linkedin ? PROFILE.linkedin.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "") : "[profile URL pending]", href: PROFILE.linkedin, Icon: Linkedin },
   { id: "email", label: "email", value: PROFILE.email || "[address pending]", href: PROFILE.email && `mailto:${PROFILE.email}`, Icon: Mail },
   ...(PROFILE.github ? [{ id: "github", label: "github", value: PROFILE.github.replace(/^https?:\/\//, ""), href: PROFILE.github, Icon: Github }] : []),
 ];
@@ -13,10 +13,10 @@ const CHANNELS = [
 const Row = ({ c, i }) => {
   const inner = (
     <>
-      <span className="flex items-center gap-3 text-[#A1A1AA] w-32 sm:w-40 shrink-0">
+      <span className="flex items-center gap-3 text-[#A1A1AA] w-28 sm:w-40 shrink-0">
         <c.Icon className="h-4 w-4 text-[#FF233D]" /> {c.label}
       </span>
-      <span className={`truncate ${c.href ? "text-[#F5F5F7]" : "text-[#A1A1AA]"}`}>{c.value}</span>
+      <span className={`min-w-0 truncate ${c.href ? "text-[#F5F5F7]" : "text-[#A1A1AA]"}`}>{c.value}</span>
       {c.href && <ArrowUpRight className="ml-auto h-4 w-4 shrink-0 text-[#A1A1AA] group-hover:text-[#FF233D] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-300" />}
       <motion.span
         aria-hidden="true"
@@ -41,7 +41,7 @@ const Row = ({ c, i }) => {
 
 export const Contact = () => (
   <section id="contact" className="relative bg-black px-5 sm:px-10 lg:px-16 pt-24 sm:pt-32 pb-36 md:pb-16" aria-labelledby="contact-title">
-    <div className="mx-auto max-w-[1440px] grid gap-14 lg:grid-cols-12 lg:items-end">
+    <div className="mx-auto max-w-[1440px] grid grid-cols-1 gap-14 lg:grid-cols-12 lg:items-end">
       <div className="lg:col-span-6">
         <p className="font-mono text-xs tracking-[0.3em] uppercase text-[#FF233D]">05 / Socials & contact</p>
         <h2 id="contact-title" className="mt-4 font-display font-black uppercase tracking-tight text-[#F5F5F7] text-4xl sm:text-6xl lg:text-7xl leading-[0.92]">

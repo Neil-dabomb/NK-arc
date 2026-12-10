@@ -8,12 +8,13 @@ export const PROFILE = {
   portrait: "https://customer-assets-4nw71qhi.emergentagent.net/job_nk-arc--9eioq8r9/artifacts/cbc3d45c7301fb01_677C96A5-991B-4B54-80A8-791CE7050964_4_5005_c.jpeg",
   instagram: "https://www.instagram.com/neil.dabomb/",
   instagramHandle: "@neil.dabomb",
-  linkedin: "",
+  linkedin: "https://www.linkedin.com/in/neil-kent-459655297/",
   email: "kentn360@gmail.com",
-  github: "",
+  github: "https://github.com/Neil-dabomb",
 };
 
-// Placeholder media/copy flagged with `draft: true` until real assets arrive.
+// Placeholder media flagged with `draft: true` until real assets arrive.
+const UP = "https://customer-assets-4nw71qhi.emergentagent.net/job_nk-arc--9eioq8r9/artifacts/";
 export const PROJECTS = [
   {
     id: "hydrotwin",
@@ -23,11 +24,11 @@ export const PROJECTS = [
     built:
       "Developed interactive visualizations for the Delaware River at Trenton and Mississippi River at St. Paul. Integrated satellite imagery, 3D terrain, watershed and geology views, animated snowfall, and environmental data charts. Added live river and weather outlooks, station comparisons, and forecast accuracy dashboards. Improved rendering efficiency through river-line batching and adjustable graphics settings.",
     stack: ["JavaScript", "Three.js", "WebXR", "MapLibre", "NOAA/NWS APIs", "USGS data"],
-    image: asset("assets/hydrotwin.jpg"),
+    image: `${UP}0f66bcb4e99dc190_Screenshot%202026-12-10%20at%2012.05.06%E2%80%AFPM.png`,
     video: "",
     demo: "",
     source: "",
-    draft: true,
+    draft: false,
     layout: "hero",
   },
   {
@@ -92,15 +93,15 @@ export const RESUME = {
   ],
 };
 
-const UP = "https://customer-assets-4nw71qhi.emergentagent.net/job_nk-arc--9eioq8r9/artifacts/";
 export const GALLERY = [
   { src: `${UP}10ea125e938128d0_056C0854-2EA8-4A5D-9079-F12ACB7197D0_1_105_c.jpeg`, caption: "Beach at sunset", span: "big", pos: "50% 45%" },
   { src: `${UP}ca7163877244315b_641CA0C5-445C-4810-A45D-494309757761_1_105_c.jpeg`, caption: "Selfie", span: "tall", pos: "50% 30%" },
   { src: `${UP}e4a62697b23d9007_D63AC244-92F2-4463-AE60-C32568D87D5A_1_105_c.jpeg`, caption: "Times Square, NYC", span: "tall", pos: "50% 55%" },
   { src: `${UP}2e3bb511f6a16b2c_450E6037-77BD-4173-8678-1FB7330CF202_4_5005_c.jpeg`, caption: "Café stop", pos: "40% 35%" },
   { src: PROFILE.portrait, caption: "On the road", pos: "50% 35%" },
-  { src: asset("assets/hydrotwin.jpg"), caption: "HydroTwin — placeholder screenshot" },
-  { src: asset("assets/hydrotwin-2.jpg"), caption: "HydroTwin — placeholder screenshot" },
+  { src: `${UP}0f66bcb4e99dc190_Screenshot%202026-12-10%20at%2012.05.06%E2%80%AFPM.png`, caption: "HydroTwin — Delaware River at Trenton, NJ", span: "big" },
+  { src: `${UP}cddaf28a83ea08b5_Screenshot%202026-12-10%20at%2012.04.38%E2%80%AFPM.png`, caption: "HydroTwin VR — US river gauges", pos: "55% 75%" },
+  { src: `${UP}99e7a16a73dc9b1e_Screenshot%202026-12-10%20at%2012.05.40%E2%80%AFPM.png`, caption: "HydroTwin — exploration charts", pos: "30% 50%" },
 ];
 
 export const MARQUEE = ["Software Engineering", "AWS", "WebXR", "Digital Systems", "UT Dallas", "Computer Engineering"];
