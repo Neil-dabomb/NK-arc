@@ -5,7 +5,7 @@ export const PROFILE = {
   subtitle: ["Computer Engineering", "Software", "Cloud"],
   school: "The University of Texas at Dallas",
   resume: asset("resume.pdf"),
-  portrait: "",
+  portrait: "https://customer-assets-4nw71qhi.emergentagent.net/job_nk-arc--9eioq8r9/artifacts/cbc3d45c7301fb01_677C96A5-991B-4B54-80A8-791CE7050964_4_5005_c.jpeg",
   instagram: "https://www.instagram.com/neil.dabomb/",
   instagramHandle: "@neil.dabomb",
   linkedin: "",

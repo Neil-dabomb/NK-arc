@@ -21,9 +21,9 @@ const draw = (i) => ({
 });
 
 const Portrait = () => (
-  <div className="relative chamfer aspect-[4/5] w-full overflow-hidden bg-[#08080C] border border-[#1F1F28]" data-testid="about-portrait">
+  <div className="group relative chamfer aspect-[4/5] w-full overflow-hidden bg-[#08080C] border border-[#1F1F28]" data-testid="about-portrait">
     {PROFILE.portrait ? (
-      <img src={PROFILE.portrait} alt="Portrait of Neil Kent" className="h-full w-full object-cover grayscale contrast-125" />
+      <img src={PROFILE.portrait} alt="Portrait of Neil Kent" className="h-full w-full object-cover object-[50%_30%] grayscale-[70%] contrast-110 transition-[filter,transform] duration-700 ease-out group-hover:grayscale-0 group-hover:scale-[1.03]" />
     ) : (
       <div className="flex h-full w-full flex-col items-center justify-center gap-6 grid-bg">
         <Logo className="h-24 w-24 opacity-90" />
