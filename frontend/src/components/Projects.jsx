@@ -7,11 +7,13 @@ import { ProjectMedia } from "./ProjectMedia";
 const SPAN = {
   hero: "md:col-span-2 lg:col-span-8 lg:row-span-2",
   compact: "lg:col-span-4",
+  tall: "md:col-span-2 lg:col-span-4 lg:row-span-2",
   wide: "md:col-span-2 lg:col-span-12",
 };
 const MEDIA = {
   hero: "aspect-[16/10] lg:aspect-auto lg:absolute lg:inset-0",
   compact: "aspect-[2/1]",
+  tall: "aspect-[2/1] lg:aspect-auto lg:flex-1 lg:min-h-[280px]",
   wide: "aspect-[16/9] lg:aspect-auto lg:w-[58%] lg:h-[380px] lg:shrink-0",
 };
 

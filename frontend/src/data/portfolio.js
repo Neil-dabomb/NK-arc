@@ -2,7 +2,7 @@ const asset = (p) => `${process.env.PUBLIC_URL}/${p}`;
 
 export const PROFILE = {
   name: "Neil Kent",
-  subtitle: ["Computer Engineering", "Software", "Cloud", "WebXR"],
+  subtitle: ["Computer Engineering", "Software", "Cloud"],
   school: "The University of Texas at Dallas",
   resume: asset("resume.pdf"),
   portrait: "",
@@ -31,23 +31,8 @@ export const PROJECTS = [
     layout: "hero",
   },
   {
-    id: "chatbot",
-    code: "P/02",
-    title: "AWS University Course Chatbot",
-    tagline: "Cloud · Conversational AI",
-    built:
-      "[Draft copy] What you built: the AWS architecture, the bot logic, and how students query course information.",
-    stack: ["AWS Lambda", "Amazon Lex", "DynamoDB", "Python"],
-    image: asset("assets/chatbot.jpg"),
-    video: "",
-    demo: "",
-    source: "",
-    draft: true,
-    layout: "compact",
-  },
-  {
     id: "marketplace",
-    code: "P/03",
+    code: "P/02",
     title: "Student Marketplace",
     tagline: "Full-stack · Web",
     built:
@@ -58,11 +43,11 @@ export const PROJECTS = [
     demo: "",
     source: "",
     draft: true,
-    layout: "compact",
+    layout: "tall",
   },
   {
     id: "alu",
-    code: "P/04",
+    code: "P/03",
     title: "ALU Design",
     tagline: "Digital systems · Hardware",
     built:
