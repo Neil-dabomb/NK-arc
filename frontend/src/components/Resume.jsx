@@ -30,7 +30,7 @@ export const Resume = () => (
   <section id="resume" className="relative bg-[#030305] px-5 sm:px-10 lg:px-16 py-24 sm:py-32" aria-labelledby="resume-title">
     <div className="mx-auto max-w-[1440px]">
       <SectionHead index="03" kicker="Résumé" title="The Dossier">
-        <a data-testid="resume-download-btn" href={PROFILE.resume} download="Neil-Kent-Resume.pdf" className="btn-primary group w-full sm:w-auto justify-center">
+        <a data-testid="resume-download-btn" href={PROFILE.resume} download="Neil-Kent-Resume.pdf" target="_blank" rel="noreferrer" className="btn-primary group w-full sm:w-auto justify-center">
           Download PDF <Download className="h-4 w-4 transition-transform duration-300 group-hover:translate-y-0.5" />
         </a>
       </SectionHead>

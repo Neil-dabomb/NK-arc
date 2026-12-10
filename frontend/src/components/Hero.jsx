@@ -64,7 +64,7 @@ export const Hero = ({ ready }) => {
             <button data-testid="hero-view-projects-btn" onClick={() => scrollToId("projects")} className="btn-primary group">
               View Projects <ArrowDownRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
             </button>
-            <a data-testid="hero-download-resume-btn" href={PROFILE.resume} download="Neil-Kent-Resume.pdf" className="btn-ghost group">
+            <a data-testid="hero-download-resume-btn" href={PROFILE.resume} download="Neil-Kent-Resume.pdf" target="_blank" rel="noreferrer" className="btn-ghost group">
               Download Résumé <Download className="h-4 w-4 transition-transform duration-300 group-hover:translate-y-0.5" />
             </a>
           </motion.div>

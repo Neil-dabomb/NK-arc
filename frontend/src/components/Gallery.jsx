@@ -91,7 +91,7 @@ export const Gallery = () => {
                 aria-label={`Enlarge: ${g.caption}`}
                 className="thumb group relative block h-full w-full overflow-hidden bg-[#08080C]"
               >
-                <img src={g.src} alt={g.caption} loading="lazy" className="h-full w-full object-cover grayscale-[60%] brightness-75 transition-[filter,transform] duration-700 ease-out group-hover:grayscale-0 group-hover:brightness-100 group-hover:scale-[1.04]" />
+                <img src={g.src} alt={g.caption} loading="lazy" style={{ objectPosition: g.pos || "50% 50%" }} className="h-full w-full object-cover grayscale-[60%] brightness-75 transition-[filter,transform] duration-700 ease-out group-hover:grayscale-0 group-hover:brightness-100 group-hover:scale-[1.04]" />
                 <span className="absolute inset-0 border border-[#FF233D]/35 group-hover:border-[#FF233D] transition-colors duration-300" />
                 <span className="absolute left-2 bottom-2 right-2 flex items-center justify-between font-mono text-[10px] tracking-[0.2em] uppercase text-[#F5F5F7] opacity-90">
                   <span className="bg-black/80 px-1.5 py-0.5">{String(i + 1).padStart(2, "0")}</span>

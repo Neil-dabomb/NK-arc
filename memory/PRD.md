@@ -21,6 +21,7 @@ Frontend-only React (CRA/craco) + Tailwind + Framer Motion + Lenis. Static data 
 - NK SVG logo + favicon
 
 ## Backlog
-- P0: Replace placeholders (portrait, photos, HydroTwin screenshots/clips, ALU materials, résumé PDF + entries, LinkedIn, email, GitHub, project copy/stack/links)
+- 2026-12-10: Real portrait, 4 gallery photos, résumé PDF + parsed entries, email kentn360@gmail.com added; projects now HydroTwin + Signal Desk (chatbot/marketplace/ALU removed); WebXR removed from hero subtitle
+- P0: Replace placeholders (HydroTwin/Signal Desk screenshots, LinkedIn, GitHub, project links, Signal Desk stack)
 - P1: GitHub Pages deploy config (homepage field + gh-pages script)
 - P2: Project detail pages / case studies
